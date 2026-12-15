@@ -15,10 +15,10 @@ I am an **8th-semester Computer Systems Engineering student** at *Tecnológico S
 `Java` • `Python` • `C++` • `C#` • `Assembly` • `JavaScript` • `HTML5` • `CSS3` • `SQL`
 
 **Databases & OS:**
-`Oracle` • `SQL Server` • `Microsoft Access` • `Linux (Fedora/UNIX)` • `Windows Server`
+`Oracle` • `SQL Server (SSMS)` • `Microsoft Access` • `Linux (Fedora/UNIX)` • `Windows Server`
 
 **Networking, Hardware & Tools:**
-`Cisco Networking (TCP/IP, Routing & Switching)` • `Arduino & IoT` • `Git` • `GitHub` • `GitLab` • `Temporal.io` • `Jira` • `Trello`
+`Cisco Networking (TCP/IP, Routing & Switching)` • `Arduino & IoT` • `Git` • `GitHub` • `GitLab` • `VS Code` • `Temporal.io` • `Jira` • `Trello`
 
 ---
 
