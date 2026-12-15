@@ -1,16 +1,29 @@
-## Hi there 👋
+### Hi there, I'm Gissel Ortega! 👋
 
-<!--
-**Gissel01/Gissel01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **8th-semester Computer Systems Engineering student** at *Tecnológico Superior de Jalisco (Zapopan)* and a **certified Programming Technician** passionate about software development, networking, and IoT.
 
-Here are some ideas to get you started:
+- 🌱 Currently focused on finishing my engineering degree, improving my English, and building backend & automation projects.
+- 💻 Experienced in academic projects involving **Java, Python, C++, C#, SQL, Arduino/IoT, Assembly, and Cisco Networking**.
+- 🤝 Active participant in open-source communities and tech workshops (*Linuxeros Zapopan*, *Temporal.io*, *Google Gemini Certified*).
+- 📫 Reach me at: **gissel_ortegalazareno@outlook.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages:**
+`Java` • `Python` • `C++` • `C#` • `Assembly` • `JavaScript` • `HTML5` • `CSS3` • `SQL`
+
+**Databases & OS:**
+`Oracle` • `SQL Server` • `Microsoft Access` • `Linux (Fedora/UNIX)` • `Windows Server`
+
+**Networking, Hardware & Tools:**
+`Cisco Networking (TCP/IP, Routing & Switching)` • `Arduino & IoT` • `Git` • `GitHub` • `GitLab` • `Temporal.io` • `Jira` • `Trello`
+
+---
+
+### 📜 Certifications & Highlights
+- 🎓 **Gemini Certified Student (University Level)** – *Google for Education (2026)*
+- 🌐 **Networking Certification** – *Cisco Networking Academy*
+- 🐍 **Python for Data Analysis Professional Certificate** – *Coursera / Google*
+- ⚙️ **Workshop: Building a Payment Agent with Temporal.io** – *Open Source Collaboration Day (2026)*
